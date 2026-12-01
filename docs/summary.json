@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:11:05+00:00",
+ "generated_at": "2026-12-01T06:13:58+00:00",
  "universe": 503,
  "scored": 503,
  "gate_passed": 216,
@@ -264,7 +264,7 @@
    "ticker": "NTAP",
    "verdict": "ADD-REVIEW",
    "value_score": 76.4,
-   "masters_score": 51.6,
+   "masters_score": 50.7,
    "flags": [],
    "past_drops": {
     "drop_studied": 29.8,
@@ -278,7 +278,7 @@
   {
    "ticker": "TER",
    "verdict": "ADD-REVIEW",
-   "value_score": 76.2,
+   "value_score": 76.0,
    "masters_score": 45.1,
    "flags": [],
    "past_drops": {
@@ -368,7 +368,7 @@
   {
    "ticker": "GOOG",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 71.0,
+   "value_score": 71.2,
    "masters_score": 60.5,
    "flags": [],
    "past_drops": {
@@ -396,6 +396,21 @@
    }
   },
   {
+   "ticker": "GOOGL",
+   "verdict": "ADD-REVIEW (masters-confirmed)",
+   "value_score": 70.9,
+   "masters_score": 60.4,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 27.8,
+    "episodes": 5,
+    "per_decade": 2.3,
+    "median_full_months": 7.5,
+    "pct_full_within_12m": 60,
+    "longest_full_months": 55.8
+   }
+  },
+  {
    "ticker": "CEG",
    "verdict": "ADD-REVIEW",
    "value_score": 70.8,
@@ -411,24 +426,9 @@
    }
   },
   {
-   "ticker": "GOOGL",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 70.7,
-   "masters_score": 60.4,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 27.8,
-    "episodes": 5,
-    "per_decade": 2.3,
-    "median_full_months": 7.5,
-    "pct_full_within_12m": 60,
-    "longest_full_months": 55.8
-   }
-  },
-  {
    "ticker": "MRVL",
    "verdict": "ADD-REVIEW",
-   "value_score": 68.4,
+   "value_score": 68.3,
    "masters_score": 50.3,
    "flags": [],
    "past_drops": {
@@ -736,28 +736,6 @@
  ],
  "opportunities": [
   {
-   "ticker": "AVGO",
-   "verdict": "ADD-REVIEW",
-   "score": 2.436,
-   "best": "Long call",
-   "expiry": "2027-05-21",
-   "p_recover": 0.6,
-   "cost": 4625.0,
-   "max_loss": 4625.0,
-   "payoff_up": 11875.0
-  },
-  {
-   "ticker": "META",
-   "verdict": "ADD-REVIEW",
-   "score": 1.021,
-   "best": "Bull call spread",
-   "expiry": "2027-09-17",
-   "p_recover": 0.7,
-   "cost": 5405.0,
-   "max_loss": 5405.0,
-   "payoff_up": 8577.0
-  },
-  {
    "ticker": "APTV",
    "verdict": "ADD-REVIEW",
    "score": 1.006,
@@ -767,17 +745,6 @@
    "cost": 3771.0,
    "max_loss": 3771.0,
    "payoff_up": 5122.0
-  },
-  {
-   "ticker": "UBER",
-   "verdict": "ADD-REVIEW",
-   "score": 0.768,
-   "best": "Bull call spread",
-   "expiry": "2028-01-21",
-   "p_recover": 0.6,
-   "cost": 800.0,
-   "max_loss": 800.0,
-   "payoff_up": 1700.0
   },
   {
    "ticker": "VRT",
@@ -791,37 +758,15 @@
    "payoff_up": 19219.5
   },
   {
-   "ticker": "AMAT",
+   "ticker": "AVGO",
    "verdict": "ADD-REVIEW",
-   "score": 0.64,
-   "best": "LEAPS call (deep in the money)",
-   "expiry": "2029-01-19",
-   "p_recover": 0.75,
-   "cost": 14900.0,
-   "max_loss": 14900.0,
-   "payoff_up": 32067.0
-  },
-  {
-   "ticker": "MRVL",
-   "verdict": "ADD-REVIEW",
-   "score": 0.541,
-   "best": "Long call",
-   "expiry": "2029-01-19",
-   "p_recover": 0.714,
-   "cost": 6130.0,
-   "max_loss": 6130.0,
-   "payoff_up": 12358.0
-  },
-  {
-   "ticker": "NFLX",
-   "verdict": null,
-   "score": 0.535,
-   "best": "Bull call spread",
-   "expiry": "2029-01-19",
-   "p_recover": 0.571,
-   "cost": 1260.0,
-   "max_loss": 1260.0,
-   "payoff_up": 3463.0
+   "score": 0.596,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.6,
+   "cost": 32430.0,
+   "max_loss": 32430.0,
+   "payoff_up": 17070.0
   },
   {
    "ticker": "CEG",
@@ -835,86 +780,73 @@
    "payoff_up": 14108.0
   },
   {
-   "ticker": "GOOGL",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "score": 0.473,
-   "best": "Bull call spread",
-   "expiry": "2028-12-15",
+   "ticker": "AMAT",
+   "verdict": "ADD-REVIEW",
+   "score": 0.509,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.625,
+   "cost": 33163.0,
+   "max_loss": 33163.0,
+   "payoff_up": 40804.0
+  },
+  {
+   "ticker": "MRVL",
+   "verdict": "ADD-REVIEW",
+   "score": 0.423,
+   "best": "Shares (no options)",
+   "expiry": null,
    "p_recover": 0.714,
-   "cost": 3950.0,
-   "max_loss": 3950.0,
-   "payoff_up": 6911.0
+   "cost": 14493.0,
+   "max_loss": 14493.0,
+   "payoff_up": 18495.0
+  },
+  {
+   "ticker": "HPE",
+   "verdict": "ADD-REVIEW (flagged)",
+   "score": 0.352,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.75,
+   "cost": 4465.0,
+   "max_loss": 4465.0,
+   "payoff_up": 2891.0
+  },
+  {
+   "ticker": "LII",
+   "verdict": "ADD-REVIEW",
+   "score": 0.348,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.714,
+   "cost": 34910.0,
+   "max_loss": 34910.0,
+   "payoff_up": 23817.0
+  },
+  {
+   "ticker": "CIEN",
+   "verdict": "ADD-REVIEW (flagged)",
+   "score": 0.275,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.667,
+   "cost": 27641.0,
+   "max_loss": 27641.0,
+   "payoff_up": 36110.0
+  },
+  {
+   "ticker": "MCHP",
+   "verdict": "ADD-REVIEW (flagged)",
+   "score": 0.257,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.667,
+   "cost": 6194.0,
+   "max_loss": 6194.0,
+   "payoff_up": 4397.0
   }
  ],
  "best_today": [
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom Inc.",
-   "verdict": "ADD-REVIEW",
-   "flags": [],
-   "score": 2.436,
-   "structure": "Long call",
-   "legs": [
-    {
-     "side": "buy",
-     "type": "call",
-     "strike": 330.0,
-     "bid": 43.6,
-     "ask": 46.25,
-     "oi": 183,
-     "spread_pct": 5.9,
-     "live": true
-    }
-   ],
-   "expiry": "2027-05-21",
-   "months": 5.6,
-   "cost": 4625.0,
-   "max_loss": 4625.0,
-   "payoff_up": 11875.0,
-   "p_recover": 0.6,
-   "past_drops": 3,
-   "median_recovery_months": 3.7,
-   "drop_now": 34.5
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms, Inc.",
-   "verdict": "ADD-REVIEW",
-   "flags": [],
-   "score": 1.021,
-   "structure": "Bull call spread",
-   "legs": [
-    {
-     "side": "buy",
-     "type": "call",
-     "strike": 640.0,
-     "bid": 102.9,
-     "ask": 106.3,
-     "oi": 329,
-     "spread_pct": 3.3,
-     "live": true
-    },
-    {
-     "side": "sell",
-     "type": "call",
-     "strike": 780.0,
-     "bid": 52.25,
-     "ask": 54.65,
-     "oi": 2274,
-     "spread_pct": 4.5,
-     "live": true
-    }
-   ],
-   "expiry": "2027-09-17",
-   "months": 9.5,
-   "cost": 5405.0,
-   "max_loss": 5405.0,
-   "payoff_up": 8577.0,
-   "p_recover": 0.7,
-   "past_drops": 8,
-   "median_recovery_months": 3.6,
-   "drop_now": 18.8
-  },
   {
    "ticker": "APTV",
    "name": "Aptiv PLC",
@@ -934,45 +866,6 @@
    "drop_now": 57.6
   },
   {
-   "ticker": "UBER",
-   "name": "Uber Technologies, Inc.",
-   "verdict": "ADD-REVIEW",
-   "flags": [],
-   "score": 0.768,
-   "structure": "Bull call spread",
-   "legs": [
-    {
-     "side": "buy",
-     "type": "call",
-     "strike": 67.5,
-     "bid": 10.95,
-     "ask": 11.8,
-     "oi": 1420,
-     "spread_pct": 7.5,
-     "live": true
-    },
-    {
-     "side": "sell",
-     "type": "call",
-     "strike": 92.5,
-     "bid": 3.8,
-     "ask": 4.45,
-     "oi": 1003,
-     "spread_pct": 15.8,
-     "live": true
-    }
-   ],
-   "expiry": "2028-01-21",
-   "months": 13.7,
-   "cost": 800.0,
-   "max_loss": 800.0,
-   "payoff_up": 1700.0,
-   "p_recover": 0.6,
-   "past_drops": 3,
-   "median_recovery_months": 8.5,
-   "drop_now": 29.0
-  },
-  {
    "ticker": "VRT",
    "name": "Vertiv Holdings, LLC",
    "verdict": "ADD-REVIEW",
@@ -989,9 +882,63 @@
    "past_drops": 3,
    "median_recovery_months": 6.1,
    "drop_now": 50.6
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "verdict": "ADD-REVIEW",
+   "flags": [],
+   "score": 0.596,
+   "structure": "Shares (no options)",
+   "legs": [],
+   "expiry": null,
+   "months": 5.6,
+   "cost": 32430.0,
+   "max_loss": 32430.0,
+   "payoff_up": 17070.0,
+   "p_recover": 0.6,
+   "past_drops": 3,
+   "median_recovery_months": 3.7,
+   "drop_now": 34.5
+  },
+  {
+   "ticker": "CEG",
+   "name": "Constellation Energy Corporatio",
+   "verdict": "ADD-REVIEW",
+   "flags": [],
+   "score": 0.534,
+   "structure": "Shares (no options)",
+   "legs": [],
+   "expiry": null,
+   "months": 7.2,
+   "cost": 23970.0,
+   "max_loss": 23970.0,
+   "payoff_up": 14108.0,
+   "p_recover": 0.667,
+   "past_drops": 1,
+   "median_recovery_months": 4.8,
+   "drop_now": 37.0
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials, Inc.",
+   "verdict": "ADD-REVIEW",
+   "flags": [],
+   "score": 0.509,
+   "structure": "Shares (no options)",
+   "legs": [],
+   "expiry": null,
+   "months": 16.5,
+   "cost": 33163.0,
+   "max_loss": 33163.0,
+   "payoff_up": 40804.0,
+   "p_recover": 0.625,
+   "past_drops": 6,
+   "median_recovery_months": 12.6,
+   "drop_now": 55.2
   }
  ],
  "paper_total_invested": 50000.0,
- "paper_value": 49263.77,
- "paper_pl_pct": -1.47
+ "paper_value": 49381.97,
+ "paper_pl_pct": -1.24
 }
