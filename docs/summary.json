@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-24T18:51:35+00:00",
+ "generated_at": "2026-12-28T22:34:43+00:00",
  "universe": 503,
  "scored": 503,
  "gate_passed": 217,
- "below_entry_count": 40,
+ "below_entry_count": 41,
  "top10": [
   "EXPE",
-  "FIS",
   "INTU",
   "SNDK",
-  "MU",
+  "FIS",
   "DECK",
+  "MU",
+  "EXE",
   "FSLR",
   "GL",
-  "EXE",
   "CRM"
  ],
  "masters_confirmed": [
@@ -22,14 +22,46 @@
   "LRCX",
   "GOOG",
   "GOOGL",
-  "KLAC",
-  "TT"
+  "TT",
+  "KLAC"
  ],
  "below_entry": [
   {
+   "ticker": "EXPE",
+   "verdict": "ADD-REVIEW (flagged)",
+   "value_score": 100.0,
+   "masters_score": 64.8,
+   "flags": [
+    "Altman Z 1.49"
+   ],
+   "past_drops": {
+    "drop_studied": 31.8,
+    "episodes": 7,
+    "per_decade": 3.4,
+    "median_full_months": 14.6,
+    "pct_full_within_12m": 17,
+    "longest_full_months": 54.3
+   }
+  },
+  {
+   "ticker": "EXE",
+   "verdict": "ADD-REVIEW",
+   "value_score": 96.8,
+   "masters_score": 45.8,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 28.3,
+    "episodes": 1,
+    "per_decade": 2.0,
+    "median_full_months": 20.1,
+    "pct_full_within_12m": 0,
+    "longest_full_months": 20.1
+   }
+  },
+  {
    "ticker": "FSLR",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 94.9,
+   "value_score": 94.8,
    "masters_score": 63.0,
    "flags": [],
    "past_drops": {
@@ -57,31 +89,16 @@
    }
   },
   {
-   "ticker": "EXE",
-   "verdict": "ADD-REVIEW",
-   "value_score": 94.2,
-   "masters_score": 45.8,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 25.0,
-    "episodes": 2,
-    "per_decade": 3.9,
-    "median_full_months": 11.1,
-    "pct_full_within_12m": 50,
-    "longest_full_months": 20.3
-   }
-  },
-  {
    "ticker": "BX",
    "verdict": "ADD-REVIEW",
-   "value_score": 94.0,
-   "masters_score": 42.8,
+   "value_score": 94.6,
+   "masters_score": 43.8,
    "flags": [],
    "past_drops": {
-    "drop_studied": 30.0,
+    "drop_studied": 30.2,
     "episodes": 4,
     "per_decade": 2.1,
-    "median_full_months": 27.1,
+    "median_full_months": 27.0,
     "pct_full_within_12m": 25,
     "longest_full_months": 65.3
    }
@@ -93,7 +110,7 @@
    "masters_score": 46.9,
    "flags": [],
    "past_drops": {
-    "drop_studied": 30.7,
+    "drop_studied": 30.9,
     "episodes": 4,
     "per_decade": 1.0,
     "median_full_months": 69.4,
@@ -104,13 +121,13 @@
   {
    "ticker": "OXY",
    "verdict": "ADD-REVIEW (flagged)",
-   "value_score": 92.0,
-   "masters_score": 34.1,
+   "value_score": 91.4,
+   "masters_score": 34.2,
    "flags": [
     "Altman Z 1.44"
    ],
    "past_drops": {
-    "drop_studied": 22.0,
+    "drop_studied": 21.3,
     "episodes": 7,
     "per_decade": 1.6,
     "median_full_months": 12.5,
@@ -121,11 +138,11 @@
   {
    "ticker": "VRT",
    "verdict": "ADD-REVIEW",
-   "value_score": 87.4,
+   "value_score": 86.9,
    "masters_score": 41.2,
    "flags": [],
    "past_drops": {
-    "drop_studied": 51.2,
+    "drop_studied": 50.6,
     "episodes": 3,
     "per_decade": 4.0,
     "median_full_months": 6.1,
@@ -140,7 +157,7 @@
    "masters_score": 47.3,
    "flags": [],
    "past_drops": {
-    "drop_studied": 57.7,
+    "drop_studied": 57.6,
     "episodes": 1,
     "per_decade": 0.7,
     "median_full_months": 6.7,
@@ -151,11 +168,11 @@
   {
    "ticker": "CRH",
    "verdict": "ADD-REVIEW",
-   "value_score": 83.2,
-   "masters_score": 42.5,
+   "value_score": 82.9,
+   "masters_score": 42.4,
    "flags": [],
    "past_drops": {
-    "drop_studied": 32.7,
+    "drop_studied": 32.5,
     "episodes": 5,
     "per_decade": 1.4,
     "median_full_months": 10.8,
@@ -166,11 +183,11 @@
   {
    "ticker": "NVR",
    "verdict": "ADD-REVIEW",
-   "value_score": 80.7,
+   "value_score": 80.9,
    "masters_score": 60.4,
    "flags": [],
    "past_drops": {
-    "drop_studied": 40.7,
+    "drop_studied": 40.9,
     "episodes": 5,
     "per_decade": 1.2,
     "median_full_months": 10.6,
@@ -181,7 +198,7 @@
   {
    "ticker": "AXP",
    "verdict": "ADD-REVIEW",
-   "value_score": 78.7,
+   "value_score": 78.2,
    "masters_score": 45.2,
    "flags": [],
    "past_drops": {
@@ -194,18 +211,53 @@
    }
   },
   {
+   "ticker": "ECHO",
+   "verdict": "ADD-REVIEW (flagged)",
+   "value_score": 77.7,
+   "masters_score": 28.3,
+   "flags": [
+    "Altman Z -0.81",
+    "interest cover -11.4x",
+    "Piotroski 3",
+    "negative FCF"
+   ],
+   "past_drops": {
+    "drop_studied": 32.1,
+    "episodes": 3,
+    "per_decade": 1.7,
+    "median_full_months": 54.7,
+    "pct_full_within_12m": 0,
+    "longest_full_months": 81.8
+   }
+  },
+  {
    "ticker": "LRCX",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 77.9,
-   "masters_score": 58.8,
+   "value_score": 77.7,
+   "masters_score": 59.0,
    "flags": [],
    "past_drops": {
-    "drop_studied": 59.2,
+    "drop_studied": 57.6,
     "episodes": 4,
     "per_decade": 1.0,
     "median_full_months": 52.0,
     "pct_full_within_12m": 0,
-    "longest_full_months": 75.1
+    "longest_full_months": 75.4
+   }
+  },
+  {
+   "ticker": "AMAT",
+   "verdict": "ADD-REVIEW",
+   "value_score": 77.0,
+   "masters_score": 58.1,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 58.9,
+    "episodes": 4,
+    "per_decade": 0.9,
+    "median_full_months": 11.5,
+    "pct_full_within_12m": 50,
+    "longest_full_months": 199.0
    }
   },
   {
@@ -224,198 +276,165 @@
    }
   },
   {
-   "ticker": "ECHO",
+   "ticker": "HPE",
    "verdict": "ADD-REVIEW (flagged)",
-   "value_score": 76.1,
-   "masters_score": 28.3,
+   "value_score": 75.8,
+   "masters_score": 37.8,
    "flags": [
-    "Altman Z -0.80",
-    "interest cover -11.4x",
-    "Piotroski 3",
-    "negative FCF"
+    "Altman Z 1.41"
    ],
    "past_drops": {
-    "drop_studied": 30.1,
-    "episodes": 3,
-    "per_decade": 1.7,
-    "median_full_months": 54.7,
-    "pct_full_within_12m": 0,
-    "longest_full_months": 82.2
-   }
-  },
-  {
-   "ticker": "AMAT",
-   "verdict": "ADD-REVIEW",
-   "value_score": 75.9,
-   "masters_score": 57.8,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 59.8,
-    "episodes": 4,
-    "per_decade": 0.9,
-    "median_full_months": 11.5,
+    "drop_studied": 32.1,
+    "episodes": 2,
+    "per_decade": 1.9,
+    "median_full_months": 21.3,
     "pct_full_within_12m": 50,
-    "longest_full_months": 199.0
+    "longest_full_months": 36.6
    }
   },
   {
    "ticker": "RJF",
    "verdict": "ADD-REVIEW",
-   "value_score": 73.6,
+   "value_score": 73.9,
    "masters_score": 55.4,
    "flags": [],
    "past_drops": {
-    "drop_studied": 15.3,
-    "episodes": 31,
-    "per_decade": 7.3,
-    "median_full_months": 7.8,
-    "pct_full_within_12m": 70,
+    "drop_studied": 15.6,
+    "episodes": 30,
+    "per_decade": 7.0,
+    "median_full_months": 8.5,
+    "pct_full_within_12m": 69,
     "longest_full_months": 46.3
    }
   },
   {
    "ticker": "GOOG",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 71.8,
+   "value_score": 72.9,
    "masters_score": 60.5,
    "flags": [],
    "past_drops": {
-    "drop_studied": 28.5,
-    "episodes": 5,
-    "per_decade": 2.3,
-    "median_full_months": 7.4,
-    "pct_full_within_12m": 60,
+    "drop_studied": 29.4,
+    "episodes": 4,
+    "per_decade": 1.9,
+    "median_full_months": 12.2,
+    "pct_full_within_12m": 50,
     "longest_full_months": 55.8
    }
   },
   {
    "ticker": "GOOGL",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 71.4,
-   "masters_score": 60.5,
+   "value_score": 72.3,
+   "masters_score": 60.3,
    "flags": [],
    "past_drops": {
-    "drop_studied": 28.3,
-    "episodes": 5,
-    "per_decade": 2.3,
-    "median_full_months": 7.5,
-    "pct_full_within_12m": 60,
-    "longest_full_months": 55.8
-   }
-  },
-  {
-   "ticker": "XOM",
-   "verdict": "ADD-REVIEW",
-   "value_score": 68.7,
-   "masters_score": 35.3,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 15.0,
-    "episodes": 19,
-    "per_decade": 3.0,
-    "median_full_months": 9.0,
+    "drop_studied": 29.0,
+    "episodes": 4,
+    "per_decade": 1.9,
+    "median_full_months": 12.3,
     "pct_full_within_12m": 50,
-    "longest_full_months": 85.3
-   }
-  },
-  {
-   "ticker": "KLAC",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 67.3,
-   "masters_score": 56.0,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 54.9,
-    "episodes": 5,
-    "per_decade": 1.1,
-    "median_full_months": 17.1,
-    "pct_full_within_12m": 20,
-    "longest_full_months": 168.9
+    "longest_full_months": 55.8
    }
   },
   {
    "ticker": "TT",
    "verdict": "ADD-REVIEW (masters-confirmed)",
-   "value_score": 67.3,
-   "masters_score": 55.3,
+   "value_score": 68.6,
+   "masters_score": 55.4,
    "flags": [],
    "past_drops": {
-    "drop_studied": 21.5,
-    "episodes": 15,
-    "per_decade": 3.3,
-    "median_full_months": 9.8,
-    "pct_full_within_12m": 53,
-    "longest_full_months": 61.2
+    "drop_studied": 22.2,
+    "episodes": 14,
+    "per_decade": 3.0,
+    "median_full_months": 12.1,
+    "pct_full_within_12m": 50,
+    "longest_full_months": 60.6
    }
   },
   {
-   "ticker": "HST",
-   "verdict": "ADD-REVIEW",
-   "value_score": 66.4,
-   "masters_score": 40.3,
+   "ticker": "KLAC",
+   "verdict": "ADD-REVIEW (masters-confirmed)",
+   "value_score": 68.0,
+   "masters_score": 56.0,
    "flags": [],
    "past_drops": {
-    "drop_studied": 10.0,
-    "episodes": 25,
-    "per_decade": 5.4,
-    "median_full_months": 3.3,
-    "pct_full_within_12m": 58,
-    "longest_full_months": 93.2
+    "drop_studied": 53.9,
+    "episodes": 5,
+    "per_decade": 1.1,
+    "median_full_months": 22.5,
+    "pct_full_within_12m": 20,
+    "longest_full_months": 171.4
+   }
+  },
+  {
+   "ticker": "XOM",
+   "verdict": "ADD-REVIEW",
+   "value_score": 67.6,
+   "masters_score": 35.3,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 14.4,
+    "episodes": 23,
+    "per_decade": 3.6,
+    "median_full_months": 8.2,
+    "pct_full_within_12m": 59,
+    "longest_full_months": 85.3
    }
   },
   {
    "ticker": "DVN",
    "verdict": "ADD-REVIEW",
-   "value_score": 66.1,
+   "value_score": 66.4,
    "masters_score": 43.2,
    "flags": [],
    "past_drops": {
-    "drop_studied": 17.3,
-    "episodes": 13,
-    "per_decade": 3.2,
-    "median_full_months": 6.4,
-    "pct_full_within_12m": 62,
+    "drop_studied": 17.6,
+    "episodes": 12,
+    "per_decade": 3.0,
+    "median_full_months": 8.4,
+    "pct_full_within_12m": 58,
     "longest_full_months": 42.4
    }
   },
   {
    "ticker": "MDT",
    "verdict": "ADD-REVIEW",
-   "value_score": 61.5,
-   "masters_score": 50.0,
+   "value_score": 62.5,
+   "masters_score": 49.8,
    "flags": [],
    "past_drops": {
-    "drop_studied": 11.2,
-    "episodes": 36,
-    "per_decade": 6.8,
-    "median_full_months": 3.9,
-    "pct_full_within_12m": 81,
-    "longest_full_months": 86.0
+    "drop_studied": 11.9,
+    "episodes": 33,
+    "per_decade": 6.2,
+    "median_full_months": 5.2,
+    "pct_full_within_12m": 79,
+    "longest_full_months": 85.7
    }
   },
   {
    "ticker": "TER",
    "verdict": "ADD-REVIEW",
-   "value_score": 60.5,
-   "masters_score": 44.4,
+   "value_score": 62.5,
+   "masters_score": 44.5,
    "flags": [],
    "past_drops": {
-    "drop_studied": 54.8,
+    "drop_studied": 53.3,
     "episodes": 6,
     "per_decade": 1.1,
-    "median_full_months": 40.8,
-    "pct_full_within_12m": 17,
-    "longest_full_months": 241.6
+    "median_full_months": 40.9,
+    "pct_full_within_12m": 0,
+    "longest_full_months": 243.0
    }
   },
   {
    "ticker": "AVY",
    "verdict": "ADD-REVIEW",
-   "value_score": 58.8,
+   "value_score": 59.0,
    "masters_score": 46.2,
    "flags": [],
    "past_drops": {
-    "drop_studied": 11.8,
+    "drop_studied": 11.9,
     "episodes": 24,
     "per_decade": 4.5,
     "median_full_months": 6.7,
@@ -424,13 +443,28 @@
    }
   },
   {
+   "ticker": "APH",
+   "verdict": "ADD-REVIEW",
+   "value_score": 55.6,
+   "masters_score": 44.8,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 12.2,
+    "episodes": 33,
+    "per_decade": 9.6,
+    "median_full_months": 3.5,
+    "pct_full_within_12m": 84,
+    "longest_full_months": 51.0
+   }
+  },
+  {
    "ticker": "HUBB",
    "verdict": "ADD-REVIEW",
-   "value_score": 56.4,
+   "value_score": 55.4,
    "masters_score": 46.2,
    "flags": [],
    "past_drops": {
-    "drop_studied": 21.3,
+    "drop_studied": 20.9,
     "episodes": 8,
     "per_decade": 1.5,
     "median_full_months": 9.3,
@@ -439,69 +473,24 @@
    }
   },
   {
-   "ticker": "APH",
-   "verdict": "ADD-REVIEW",
-   "value_score": 56.1,
-   "masters_score": 44.8,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 12.7,
-    "episodes": 32,
-    "per_decade": 9.3,
-    "median_full_months": 3.3,
-    "pct_full_within_12m": 83,
-    "longest_full_months": 51.0
-   }
-  },
-  {
    "ticker": "TEL",
    "verdict": "ADD-REVIEW",
-   "value_score": 55.7,
+   "value_score": 55.2,
    "masters_score": 53.9,
    "flags": [],
    "past_drops": {
-    "drop_studied": 12.8,
+    "drop_studied": 12.4,
     "episodes": 9,
     "per_decade": 4.8,
     "median_full_months": 16.5,
     "pct_full_within_12m": 44,
-    "longest_full_months": 31.1
-   }
-  },
-  {
-   "ticker": "ZBRA",
-   "verdict": "ADD-REVIEW",
-   "value_score": 54.7,
-   "masters_score": 40.5,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 17.0,
-    "episodes": 16,
-    "per_decade": 4.6,
-    "median_full_months": 5.2,
-    "pct_full_within_12m": 69,
-    "longest_full_months": 110.9
-   }
-  },
-  {
-   "ticker": "PCAR",
-   "verdict": "ADD-REVIEW",
-   "value_score": 53.8,
-   "masters_score": 32.2,
-   "flags": [],
-   "past_drops": {
-    "drop_studied": 22.8,
-    "episodes": 14,
-    "per_decade": 3.0,
-    "median_full_months": 15.0,
-    "pct_full_within_12m": 43,
-    "longest_full_months": 70.7
+    "longest_full_months": 31.2
    }
   },
   {
    "ticker": "GLW",
    "verdict": "ADD-REVIEW",
-   "value_score": 52.7,
+   "value_score": 53.5,
    "masters_score": 29.5,
    "flags": [],
    "past_drops": {
@@ -514,30 +503,43 @@
    }
   },
   {
-   "ticker": "FRT",
-   "verdict": "ADD-REVIEW (flagged)",
-   "value_score": 47.5,
-   "masters_score": 39.3,
-   "flags": [
-    "Altman Z 1.19"
-   ],
+   "ticker": "PCAR",
+   "verdict": "ADD-REVIEW",
+   "value_score": 53.1,
+   "masters_score": 32.1,
+   "flags": [],
    "past_drops": {
-    "drop_studied": 13.9,
-    "episodes": 23,
-    "per_decade": 4.3,
-    "median_full_months": 4.9,
-    "pct_full_within_12m": 61,
-    "longest_full_months": 115.2
+    "drop_studied": 22.8,
+    "episodes": 14,
+    "per_decade": 3.0,
+    "median_full_months": 15.0,
+    "pct_full_within_12m": 43,
+    "longest_full_months": 70.7
+   }
+  },
+  {
+   "ticker": "ZBRA",
+   "verdict": "ADD-REVIEW",
+   "value_score": 50.8,
+   "masters_score": 40.6,
+   "flags": [],
+   "past_drops": {
+    "drop_studied": 14.8,
+    "episodes": 21,
+    "per_decade": 6.1,
+    "median_full_months": 3.1,
+    "pct_full_within_12m": 76,
+    "longest_full_months": 111.0
    }
   },
   {
    "ticker": "CDNS",
    "verdict": "ADD-REVIEW",
-   "value_score": 47.1,
-   "masters_score": 49.9,
+   "value_score": 47.5,
+   "masters_score": 49.8,
    "flags": [],
    "past_drops": {
-    "drop_studied": 32.9,
+    "drop_studied": 33.2,
     "episodes": 6,
     "per_decade": 1.5,
     "median_full_months": 7.6,
@@ -546,13 +548,30 @@
    }
   },
   {
+   "ticker": "FRT",
+   "verdict": "ADD-REVIEW (flagged)",
+   "value_score": 46.3,
+   "masters_score": 39.3,
+   "flags": [
+    "Altman Z 1.20"
+   ],
+   "past_drops": {
+    "drop_studied": 13.5,
+    "episodes": 24,
+    "per_decade": 4.5,
+    "median_full_months": 5.0,
+    "pct_full_within_12m": 62,
+    "longest_full_months": 115.2
+   }
+  },
+  {
    "ticker": "KEYS",
    "verdict": "ADD-REVIEW",
-   "value_score": 44.0,
-   "masters_score": 42.8,
+   "value_score": 46.1,
+   "masters_score": 42.9,
    "flags": [],
    "past_drops": {
-    "drop_studied": 21.1,
+    "drop_studied": 21.2,
     "episodes": 4,
     "per_decade": 3.5,
     "median_full_months": 13.6,
@@ -563,10 +582,10 @@
   {
    "ticker": "WMB",
    "verdict": "ADD-REVIEW (flagged)",
-   "value_score": 40.9,
-   "masters_score": 36.5,
+   "value_score": 41.1,
+   "masters_score": 36.4,
    "flags": [
-    "Altman Z 1.43"
+    "Altman Z 1.42"
    ],
    "past_drops": {
     "drop_studied": 10.0,
@@ -580,7 +599,7 @@
   {
    "ticker": "SPGI",
    "verdict": "ADD-REVIEW",
-   "value_score": 40.5,
+   "value_score": 40.4,
    "masters_score": 46.3,
    "flags": [],
    "past_drops": {
@@ -595,8 +614,8 @@
   {
    "ticker": "WAB",
    "verdict": "ADD-REVIEW",
-   "value_score": 40.2,
-   "masters_score": 42.8,
+   "value_score": 40.1,
+   "masters_score": 42.7,
    "flags": [],
    "past_drops": {
     "drop_studied": 10.0,
@@ -610,23 +629,23 @@
   {
    "ticker": "MPWR",
    "verdict": "ADD-REVIEW",
-   "value_score": 34.9,
+   "value_score": 35.7,
    "masters_score": 45.6,
    "flags": [],
    "past_drops": {
-    "drop_studied": 16.3,
-    "episodes": 20,
-    "per_decade": 9.4,
-    "median_full_months": 3.4,
-    "pct_full_within_12m": 84,
+    "drop_studied": 15.7,
+    "episodes": 23,
+    "per_decade": 10.8,
+    "median_full_months": 2.4,
+    "pct_full_within_12m": 86,
     "longest_full_months": 59.5
    }
   },
   {
    "ticker": "ECL",
    "verdict": "ADD-REVIEW",
-   "value_score": 16.6,
-   "masters_score": 40.6,
+   "value_score": 16.7,
+   "masters_score": 40.5,
    "flags": [],
    "past_drops": {
     "drop_studied": 10.0,
@@ -640,272 +659,272 @@
  ],
  "opportunities": [
   {
-   "ticker": "AMAT",
-   "verdict": "ADD-REVIEW",
-   "score": 1.297,
-   "best": "Bull call spread",
-   "expiry": "2029-01-19",
-   "p_recover": 0.667,
-   "cost": 7950.0,
-   "max_loss": 7950.0,
-   "payoff_up": 36017.0
-  },
-  {
    "ticker": "APTV",
    "verdict": "ADD-REVIEW",
-   "score": 1.014,
+   "score": 1.005,
    "best": "Shares (no options)",
    "expiry": null,
    "p_recover": 0.667,
-   "cost": 3758.0,
-   "max_loss": 3758.0,
-   "payoff_up": 5135.0
+   "cost": 3773.0,
+   "max_loss": 3773.0,
+   "payoff_up": 5120.0
   },
   {
    "ticker": "VRT",
    "verdict": "ADD-REVIEW",
-   "score": 0.715,
+   "score": 0.694,
    "best": "Shares (no options)",
    "expiry": null,
    "p_recover": 0.6,
-   "cost": 18555.0,
-   "max_loss": 18555.0,
-   "payoff_up": 19438.5
-  },
-  {
-   "ticker": "GOOGL",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "score": 0.52,
-   "best": "Bull call spread",
-   "expiry": "2028-12-15",
-   "p_recover": 0.714,
-   "cost": 4000.0,
-   "max_loss": 4000.0,
-   "payoff_up": 7361.0
-  },
-  {
-   "ticker": "GOOG",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "score": 0.492,
-   "best": "Bull call spread",
-   "expiry": "2028-12-15",
-   "p_recover": 0.714,
-   "cost": 4145.0,
-   "max_loss": 4145.0,
-   "payoff_up": 7302.0
+   "cost": 18758.0,
+   "max_loss": 18758.0,
+   "payoff_up": 19235.5
   },
   {
    "ticker": "XOM",
    "verdict": "ADD-REVIEW",
-   "score": 0.319,
+   "score": 0.423,
+   "best": "Bull call spread",
+   "expiry": "2028-12-15",
+   "p_recover": 0.76,
+   "cost": 975.0,
+   "max_loss": 975.0,
+   "payoff_up": 1375.0
+  },
+  {
+   "ticker": "GOOGL",
+   "verdict": "ADD-REVIEW (masters-confirmed)",
+   "score": 0.418,
    "best": "Bull call spread",
    "expiry": "2029-01-19",
-   "p_recover": 0.714,
-   "cost": 1010.0,
-   "max_loss": 1010.0,
-   "payoff_up": 1340.0
+   "p_recover": 0.667,
+   "cost": 4070.0,
+   "max_loss": 4070.0,
+   "payoff_up": 7291.0
   },
   {
    "ticker": "GLW",
    "verdict": "ADD-REVIEW",
-   "score": 0.305,
+   "score": 0.302,
    "best": "Bull call spread",
    "expiry": "2029-01-19",
    "p_recover": 0.333,
-   "cost": 2655.0,
-   "max_loss": 2655.0,
-   "payoff_up": 10345.0
+   "cost": 2670.0,
+   "max_loss": 2670.0,
+   "payoff_up": 10330.0
   },
   {
    "ticker": "CRM",
    "verdict": null,
-   "score": 0.279,
+   "score": 0.282,
    "best": "Shares (no options)",
    "expiry": null,
    "p_recover": 0.8,
-   "cost": 15667.0,
-   "max_loss": 15667.0,
-   "payoff_up": 11244.0
-  },
-  {
-   "ticker": "FSLR",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "score": 0.248,
-   "best": "Bull call spread",
-   "expiry": "2029-01-19",
-   "p_recover": 0.333,
-   "cost": 3525.0,
-   "max_loss": 3525.0,
-   "payoff_up": 12475.0
+   "cost": 15603.0,
+   "max_loss": 15603.0,
+   "payoff_up": 11308.0
   },
   {
    "ticker": "OXY",
    "verdict": "ADD-REVIEW (flagged)",
-   "score": 0.243,
+   "score": 0.277,
    "best": "Bull call spread",
    "expiry": "2029-01-19",
    "p_recover": 0.556,
-   "cost": 460.0,
-   "max_loss": 460.0,
-   "payoff_up": 785.0
+   "cost": 440.0,
+   "max_loss": 440.0,
+   "payoff_up": 805.0
+  },
+  {
+   "ticker": "MPWR",
+   "verdict": "ADD-REVIEW",
+   "score": 0.218,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.72,
+   "cost": 144468.0,
+   "max_loss": 144468.0,
+   "payoff_up": 26941.0
+  },
+  {
+   "ticker": "FSLR",
+   "verdict": "ADD-REVIEW (masters-confirmed)",
+   "score": 0.188,
+   "best": "Bull call spread",
+   "expiry": "2029-01-19",
+   "p_recover": 0.333,
+   "cost": 3845.0,
+   "max_loss": 3845.0,
+   "payoff_up": 12155.0
+  },
+  {
+   "ticker": "AMAT",
+   "verdict": "ADD-REVIEW",
+   "score": 0.182,
+   "best": "Shares (no options)",
+   "expiry": null,
+   "p_recover": 0.667,
+   "cost": 30399.0,
+   "max_loss": 30399.0,
+   "payoff_up": 43568.0
   }
  ],
  "best_today": [
-  {
-   "ticker": "AMAT",
-   "name": "Applied Materials, Inc.",
-   "verdict": "ADD-REVIEW",
-   "flags": [],
-   "score": 1.297,
-   "structure": "Bull call spread",
-   "legs": [
-    {
-     "side": "buy",
-     "type": "call",
-     "strike": 300.0,
-     "bid": 97.15,
-     "ask": 101.85,
-     "oi": 142,
-     "spread_pct": 4.7,
-     "live": true
-    },
-    {
-     "side": "sell",
-     "type": "call",
-     "strike": 740.0,
-     "bid": 22.35,
-     "ask": 26.85,
-     "oi": 111,
-     "spread_pct": 18.3,
-     "live": true
-    }
-   ],
-   "expiry": "2029-01-19",
-   "months": 24.9,
-   "cost": 7950.0,
-   "max_loss": 7950.0,
-   "payoff_up": 36017.0,
-   "p_recover": 0.667,
-   "past_drops": 4,
-   "median_recovery_months": 11.5,
-   "drop_now": 59.8
-  },
   {
    "ticker": "APTV",
    "name": "Aptiv PLC",
    "verdict": "ADD-REVIEW",
    "flags": [],
-   "score": 1.014,
+   "score": 1.005,
    "structure": "Shares (no options)",
    "legs": [],
    "expiry": null,
    "months": 10.1,
-   "cost": 3758.0,
-   "max_loss": 3758.0,
-   "payoff_up": 5135.0,
+   "cost": 3773.0,
+   "max_loss": 3773.0,
+   "payoff_up": 5120.0,
    "p_recover": 0.667,
    "past_drops": 1,
    "median_recovery_months": 6.7,
-   "drop_now": 57.7
+   "drop_now": 57.6
   },
   {
    "ticker": "VRT",
    "name": "Vertiv Holdings, LLC",
    "verdict": "ADD-REVIEW",
    "flags": [],
-   "score": 0.715,
+   "score": 0.694,
    "structure": "Shares (no options)",
    "legs": [],
    "expiry": null,
    "months": 9.1,
-   "cost": 18555.0,
-   "max_loss": 18555.0,
-   "payoff_up": 19438.5,
+   "cost": 18758.0,
+   "max_loss": 18758.0,
+   "payoff_up": 19235.5,
    "p_recover": 0.6,
    "past_drops": 3,
    "median_recovery_months": 6.1,
-   "drop_now": 51.2
+   "drop_now": 50.6
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil Holdings Corporation",
+   "verdict": "ADD-REVIEW",
+   "flags": [],
+   "score": 0.423,
+   "structure": "Bull call spread",
+   "legs": [
+    {
+     "side": "buy",
+     "type": "call",
+     "strike": 165.0,
+     "bid": 24.15,
+     "ask": 25.1,
+     "oi": 2051,
+     "spread_pct": 3.9,
+     "live": true
+    },
+    {
+     "side": "sell",
+     "type": "call",
+     "strike": 190.0,
+     "bid": 15.35,
+     "ask": 15.85,
+     "oi": 327,
+     "spread_pct": 3.2,
+     "live": true
+    }
+   ],
+   "expiry": "2028-12-15",
+   "months": 23.6,
+   "cost": 975.0,
+   "max_loss": 975.0,
+   "payoff_up": 1375.0,
+   "p_recover": 0.76,
+   "past_drops": 23,
+   "median_recovery_months": 8.2,
+   "drop_now": 14.4
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet Inc.",
    "verdict": "ADD-REVIEW (masters-confirmed)",
    "flags": [],
-   "score": 0.52,
+   "score": 0.418,
    "structure": "Bull call spread",
    "legs": [
     {
      "side": "buy",
      "type": "call",
      "strike": 295.0,
-     "bid": 71.5,
-     "ask": 72.85,
-     "oi": 313,
-     "spread_pct": 1.9,
-     "live": true
-    },
-    {
-     "side": "sell",
-     "type": "call",
-     "strike": 410.0,
-     "bid": 32.85,
-     "ask": 34.15,
-     "oi": 524,
-     "spread_pct": 3.9,
-     "live": true
-    }
-   ],
-   "expiry": "2028-12-15",
-   "months": 23.7,
-   "cost": 4000.0,
-   "max_loss": 4000.0,
-   "payoff_up": 7361.0,
-   "p_recover": 0.714,
-   "past_drops": 5,
-   "median_recovery_months": 7.5,
-   "drop_now": 28.3
-  },
-  {
-   "ticker": "GOOG",
-   "name": "Alphabet Inc.",
-   "verdict": "ADD-REVIEW (masters-confirmed)",
-   "flags": [],
-   "score": 0.492,
-   "structure": "Bull call spread",
-   "legs": [
-    {
-     "side": "buy",
-     "type": "call",
-     "strike": 290.0,
-     "bid": 69.35,
-     "ask": 71.9,
-     "oi": 756,
+     "bid": 71.0,
+     "ask": 73.6,
+     "oi": 144,
      "spread_pct": 3.6,
      "live": true
     },
     {
      "side": "sell",
      "type": "call",
-     "strike": 405.0,
-     "bid": 30.45,
-     "ask": 33.95,
-     "oi": 236,
-     "spread_pct": 10.9,
+     "strike": 410.0,
+     "bid": 32.9,
+     "ask": 35.05,
+     "oi": 279,
+     "spread_pct": 6.3,
      "live": true
     }
    ],
-   "expiry": "2028-12-15",
-   "months": 23.7,
-   "cost": 4145.0,
-   "max_loss": 4145.0,
-   "payoff_up": 7302.0,
-   "p_recover": 0.714,
-   "past_drops": 5,
-   "median_recovery_months": 7.4,
-   "drop_now": 28.5
+   "expiry": "2029-01-19",
+   "months": 24.7,
+   "cost": 4070.0,
+   "max_loss": 4070.0,
+   "payoff_up": 7291.0,
+   "p_recover": 0.667,
+   "past_drops": 4,
+   "median_recovery_months": 12.3,
+   "drop_now": 29.0
+  },
+  {
+   "ticker": "GLW",
+   "name": "Corning Incorporated",
+   "verdict": "ADD-REVIEW",
+   "flags": [],
+   "score": 0.302,
+   "structure": "Bull call spread",
+   "legs": [
+    {
+     "side": "buy",
+     "type": "call",
+     "strike": 110.0,
+     "bid": 33.5,
+     "ask": 36.7,
+     "oi": 154,
+     "spread_pct": 9.1,
+     "live": true
+    },
+    {
+     "side": "sell",
+     "type": "call",
+     "strike": 240.0,
+     "bid": 10.0,
+     "ask": 12.0,
+     "oi": 281,
+     "spread_pct": 18.2,
+     "live": true
+    }
+   ],
+   "expiry": "2029-01-19",
+   "months": 24.7,
+   "cost": 2670.0,
+   "max_loss": 2670.0,
+   "payoff_up": 10330.0,
+   "p_recover": 0.333,
+   "past_drops": 1,
+   "median_recovery_months": 294.4,
+   "drop_now": 60.6
   }
  ],
  "paper_total_invested": 140000.0,
- "paper_value": 152825.76,
- "paper_pl_pct": 9.16
+ "paper_value": 154009.12,
+ "paper_pl_pct": 10.01
 }
